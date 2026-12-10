@@ -14,7 +14,7 @@ I build websites and systems that make running a business easier. Open to full-t
 #### Stack
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-frontend-dark.svg"><img src="cards/stack-frontend-light.svg" width="32.4%" alt="Frontend: Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-backend-dark.svg"><img src="cards/stack-backend-light.svg" width="32.4%" alt="Backend and data: PHP, Java, Node.js, SQL, MySQL, Supabase, Firebase"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-tools-dark.svg"><img src="cards/stack-tools-light.svg" width="32.4%" alt="Tools: Git, GitHub, Figma, Google Apps Script, Vercel, XAMPP"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/tech-frontend-dark.svg"><img src="cards/tech-frontend-light.svg" width="32.4%" alt="Frontend: Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="cards/tech-backend-dark.svg"><img src="cards/tech-backend-light.svg" width="32.4%" alt="Backend and data: PHP, Java, Node.js, SQL, MySQL, Supabase, Firebase"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="cards/tech-tools-dark.svg"><img src="cards/tech-tools-light.svg" width="32.4%" alt="Tools: Git, GitHub, Figma, Google Apps Script, Vercel, XAMPP"></picture>
 </p>
 
 <br>
