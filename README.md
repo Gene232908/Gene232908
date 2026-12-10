@@ -11,8 +11,7 @@ I build websites and systems that make running a business easier. Open to full-t
 <a href="https://onlinetindahan.vercel.app/#gh-light-mode-only"><img src="cards/tindahan-light.svg" width="49%" alt="Tindahan Tracker" title="Tindahan Tracker"></a><a href="https://onlinetindahan.vercel.app/#gh-dark-mode-only"><img src="cards/tindahan-dark.svg" width="49%" alt="Tindahan Tracker" title="Tindahan Tracker"></a>&nbsp;<a href="https://panaykautang.vercel.app/#gh-light-mode-only"><img src="cards/utang-list-light.svg" width="49%" alt="Utang List" title="Utang List"></a><a href="https://panaykautang.vercel.app/#gh-dark-mode-only"><img src="cards/utang-list-dark.svg" width="49%" alt="Utang List" title="Utang List"></a>
 </p>
 
-More at [genemat.site](https://www.genemat.site/#works)
-
+<p align="center">More at <a href="https://www.genemat.site/#works">genemat.site</a></p>
 
 #### Stack
 
