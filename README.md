@@ -13,9 +13,6 @@ I build websites and systems that make running a business easier. Open to full-t
 
 More at [genemat.site](https://www.genemat.site/#works)
 
-#### What I do
-
-Full-stack web development · Business systems · Workflow automation · UI/UX and web design
 
 #### Stack
 
