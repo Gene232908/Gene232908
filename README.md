@@ -1,7 +1,7 @@
 Full-stack web developer and IT specialist based in the Philippines.
 I build websites and systems that make running a business easier. Open to full-time roles.
 
-#### Selected work
+<h3 align="center">SELECTED WORK</h3>
 
 <p>
 <a href="https://maxg-kappa.vercel.app/#gh-light-mode-only"><img src="cards/work-max-group-light.svg" width="49%" alt="Max Group" title="Max Group"></a><a href="https://maxg-kappa.vercel.app/#gh-dark-mode-only"><img src="cards/work-max-group-dark.svg" width="49%" alt="Max Group" title="Max Group"></a>&nbsp;<a href="https://www.genemat.site/#gh-light-mode-only"><img src="cards/work-maxbeaut-light.svg" width="49%" alt="MaxBeaut Attendance" title="MaxBeaut Attendance"></a><a href="https://www.genemat.site/#gh-dark-mode-only"><img src="cards/work-maxbeaut-dark.svg" width="49%" alt="MaxBeaut Attendance" title="MaxBeaut Attendance"></a><br>
@@ -11,7 +11,7 @@ I build websites and systems that make running a business easier. Open to full-t
 
 <p align="center">More at <a href="https://www.genemat.site/#works">genemat.site</a></p>
 
-#### Stack
+<h3 align="center">STACK</h3>
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-c-frontend-dark.svg"><img src="cards/stack-c-frontend-light.svg" width="32.4%" alt="Frontend: Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-c-backend-dark.svg"><img src="cards/stack-c-backend-light.svg" width="32.4%" alt="Backend and data: PHP, Java, Node.js, SQL, MySQL, Supabase, Firebase"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-c-tools-dark.svg"><img src="cards/stack-c-tools-light.svg" width="32.4%" alt="Tools: Git, GitHub, Figma, Google Apps Script, Vercel, XAMPP"></picture>
