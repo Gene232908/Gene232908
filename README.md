@@ -1,5 +1,3 @@
-### Gene Wagas
-
 Full-stack web developer and IT specialist based in the Philippines.
 I build websites and systems that make running a business easier. Open to full-time roles.
 
